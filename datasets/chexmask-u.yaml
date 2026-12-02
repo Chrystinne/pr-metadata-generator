@@ -1,0 +1,33 @@
+Name: 'CheXmask-U: Uncertainty Estimation for Landmark-Based Anatomical Segmentation
+  Masks in Chest X-ray Images'
+Description: We present an extended version of the CheXmask dataset, augmenting the
+  original anatomical segmentation masks of chest X-rays with node-wise uncertainty
+  estimates. The dataset retains the comprehensive coverage of five public sources—ChestX-ray8,
+  CheXpert, MIMIC-CXR-JPG, Padchest, and VinDr-CXR—while providing uncertainty estimates
+  for each anatomical landmark. CheXmask-U enables both landmark-level and image-level
+  uncertainty assessment, supporting uncertainty-aware segmentation research, robustness
+  evaluation, calibration analysis, and out-of-distribution detection in medical imaging.
+  The dataset includes preprocessed landmark-based segmentation masks for the left
+  lung, right lung, and heart with corresponding node-wise uncertainty estimates,
+  as well as the original individual quality control scores for each of the masks
+  based on Reverse Classification Accuracy (RCA). The obtained uncertainty estimates
+  were evaluated using manual landmark annotations, synthetic corruption experiments,
+  and out-of-distribution analyses, demonstrating meaningful relationships between
+  uncertainty and prediction reliability.
+Documentation: https://doi.org/10.13026/6vn3-3j51
+Contact: https://physionet.org/about/#contact_us
+ManagedBy: '[PhysioNet](https://physionet.org/)'
+UpdateFrequency: Not updated
+Tags:
+- aws-pds
+- life sciences
+- health
+- medicine
+License: Creative Commons Attribution 4.0 International Public License
+Resources:
+- Description: https://doi.org/10.13026/6vn3-3j51
+  ARN: arn:aws:s3:::physionet-open/chexmask-u/
+  Region: us-east-1
+  Type: S3 Bucket
+ADXCategories:
+- Healthcare & Life Sciences Data

@@ -1,0 +1,32 @@
+Name: 'augsig: A Python Package for Physiological Signal Augmentation'
+Description: The augsig package is a modular and extensible Python library for physiological
+  signal augmentation. It provides a set of physiologically consistent augmentation
+  methods for biomedical signals, designed to enhance data diversity, improve generalization
+  of machine learning models, and support controlled signal-level experiments. Its
+  NumPy-based implementation focuses on reproducibility, signal morphology preservation,
+  and extensibility. Augmentation methods include time warping, amplitude modulation
+  and drift, noise injection, and artifact simulation. Time warping and amplitude
+  transformations are realized through Bézier and PCHIP curves, providing smooth,
+  parametric deformations with mathematically guaranteed monotonicity. Each augmentation
+  method exposes multiple configurable parameters, offering fine-grained control over
+  the nature and degree of signal distortion. A multi-recipe pipeline architecture
+  enables arbitrary combinations of transforms to be composed in a single call, supporting
+  diverse augmentation strategies from simple single-transform perturbations to complex
+  compound distortions.
+Documentation: https://doi.org/10.13026/5qr1-ka61
+Contact: https://physionet.org/about/#contact_us
+ManagedBy: '[PhysioNet](https://physionet.org/)'
+UpdateFrequency: Not updated
+Tags:
+- aws-pds
+- life sciences
+- health
+- medicine
+License: The 3-Clause BSD License
+Resources:
+- Description: https://doi.org/10.13026/5qr1-ka61
+  ARN: arn:aws:s3:::physionet-open/augsig/
+  Region: us-east-1
+  Type: S3 Bucket
+ADXCategories:
+- Healthcare & Life Sciences Data

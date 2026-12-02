@@ -1,0 +1,34 @@
+Name: 'Noise Holter Database: a multi-device, multi-arrhythmia real-world clinical
+  ECG signal quality benchmark'
+Description: 'The Noise Holter Database is a publicly available, multi-arrhythmia
+  Holter ECG dataset comprising 258 two-lead recordings from distinct subjects. The
+  primary objective of making this resource available is to facilitate the development
+  of software for filtering out noisy segments in ambulatory recordings. The dataset
+  includes a wide spectrum of spontaneous cardiac arrhythmias—including atrial fibrillation,
+  ventricular tachycardia, AV block, and supraventricular tachycardia—captured under
+  real-world ambulatory conditions with authentic environmental noise. Encompassing
+  approximately 35 hours of data, the database features 6,255 ECG segments. These
+  segments include expert-assigned multi-label signal quality annotations classified
+  into three functional levels: Clean (43.7%), N1 where QRS is identifiable (36.0%),
+  and N2 where QRS is unidentifiable (20.3%). Inter-rater agreement, assessed on a
+  comprehensive validation subset of 2,166 events, yielded a Cohen''s kappa of 0.83,
+  demonstrating the robustness of the labeling process. This dataset effectively addresses
+  the critical absence of publicly available benchmarks with authentic, naturally
+  occurring ambulatory noise annotations.'
+Documentation: https://doi.org/10.13026/8kac-hn03
+Contact: https://physionet.org/about/#contact_us
+ManagedBy: '[PhysioNet](https://physionet.org/)'
+UpdateFrequency: Not updated
+Tags:
+- aws-pds
+- life sciences
+- health
+- medicine
+License: Open Data Commons Attribution License v1.0
+Resources:
+- Description: https://doi.org/10.13026/8kac-hn03
+  ARN: arn:aws:s3:::physionet-open/noise-holter-database/
+  Region: us-east-1
+  Type: S3 Bucket
+ADXCategories:
+- Healthcare & Life Sciences Data

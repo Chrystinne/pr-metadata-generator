@@ -1,0 +1,37 @@
+Name: 'Point-of-Care Gastric Ultrasound in Healthy Volunteers: Cine Loops and Still
+  Images Across Four Controlled Gastric Content States'
+Description: Point-of-care gastric ultrasound is used before anaesthesia to judge
+  whether the stomach is empty, holds clear fluid, or holds solid content, the last
+  being the finding that most changes airway management. Work on automated interpretation
+  has been limited by a lack of openly available data. This dataset contains 720 gastric
+  ultrasound acquisitions from 30 fasted healthy adult volunteers. Each volunteer
+  was imaged in four gastric states — fasted, after 250 mL of water, early after a
+  solid meal, and late after that meal — in both the supine and right lateral decubitus
+  positions. Each of the eight state-position combinations yielded one still image
+  and two five-second cine loops, giving 240 stills and 480 loops. All imaging was
+  performed by one operator on a single curvilinear system. Gastric content was set
+  by the study protocol rather than judged from the image, so every acquisition carries
+  a protocol-derived state label. Cine loops are released in full. Every frame is
+  cropped to the acoustic sector, which removes the acquisition date and time, the
+  session code, the manufacturer and hospital logos, the depth scale, and the operator's
+  on-screen annotation. Machine settings and the timing of each acquisition relative
+  to ingestion are provided as tabular files; participant demographics are reported
+  in aggregate only. A future version will add gastric state labels assigned independently
+  by experienced operators reading the images blind.
+Documentation: https://doi.org/10.13026/xpj0-mv11
+Contact: https://physionet.org/about/#contact_us
+ManagedBy: '[PhysioNet](https://physionet.org/)'
+UpdateFrequency: Not updated
+Tags:
+- aws-pds
+- life sciences
+- health
+- medicine
+License: Creative Commons Attribution 4.0 International Public License
+Resources:
+- Description: https://doi.org/10.13026/xpj0-mv11
+  ARN: arn:aws:s3:::physionet-open/gastric-ultrasound/
+  Region: us-east-1
+  Type: S3 Bucket
+ADXCategories:
+- Healthcare & Life Sciences Data

@@ -1,0 +1,38 @@
+Name: Supportive Periodontal Therapy Clinical Examination Data
+Description: This dataset contains longitudinal clinical data from 883 patients who
+  received supportive periodontal therapy (SPT) at the Medi School of Dental Hygiene,
+  Bern, Switzerland, 1985-2011. It covers 11,842 SPT visits, each recording the teeth
+  present, the sites bleeding on probing, the sites in each residual probing depth
+  (PPD) category, and the time since the preceding visit. Patient-level variables
+  comprise age, sex, smoking status, medical history, disease severity at the initial
+  examination, and findings before and after active therapy. The data were collected
+  during routine care and assembled to address questions maintenance protocols answer
+  only loosely, beginning with how long the interval between visits should be. They
+  supported analyses of patient compliance with scheduled visits and of bleeding on
+  probing in relation to smoking status, and the derivation and validation of an algorithm,
+  now in clinical use, that computes the interval to the next visit from a patient's
+  residual probing depth profile. Probing depths were recorded at six sites per tooth
+  and bleeding on probing at four. Sites of 0 to 3 mm were not recorded and depths
+  of 8 mm or more were not distinguished from 7 mm. Because intervals were assigned
+  from bleeding scores and disease severity rather than at random, comparisons of
+  interval length with outcome are confounded by indication. Every manual edit made
+  during data preparation is documented visit by visit in a separate file, and scripts
+  in R and Python reproduce the algorithm and the published stability thresholds from
+  these files.
+Documentation: https://doi.org/10.13026/cn9b-2632
+Contact: https://physionet.org/about/#contact_us
+ManagedBy: '[PhysioNet](https://physionet.org/)'
+UpdateFrequency: Not updated
+Tags:
+- aws-pds
+- life sciences
+- health
+- medicine
+License: Creative Commons Attribution 4.0 International Public License
+Resources:
+- Description: https://doi.org/10.13026/cn9b-2632
+  ARN: arn:aws:s3:::physionet-open/supportive-periodontal-therapy/
+  Region: us-east-1
+  Type: S3 Bucket
+ADXCategories:
+- Healthcare & Life Sciences Data
