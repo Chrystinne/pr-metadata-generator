@@ -1,0 +1,39 @@
+Name: 'Auricle: A Multimodal Wearable Sensing Dataset for Cardiovascular and Hemodynamic
+  Assessment'
+Description: 'Wearable cardiovascular monitoring aims to transition cardiovascular
+  care from episodic clinical visits to continuous, free-living assessment. Many proposed
+  systems use smartwatches and smart rings to capture varying combinations of photoplethysmography
+  (PPG), electrocardiography (ECG), and seismocardiography (SCG) signals. More recently,
+  earable devices like wireless earbuds have been leveraged for similar sensing applications;
+  beyond being equipped with PPG, they can also detect in-ear cardiac audio using
+  the embedded microphones required for active noise cancellation. Regardless of form
+  factor or signal modality, wearable cardiovascular monitors are typically evaluated
+  on bespoke, narrowly scoped datasets, leaving open questions about their accuracy,
+  generalizability, and trade-offs. Auricle is a dataset comprising synchronous, noninvasive
+  cardiovascular signals collected from 70 participants: 28 with lived experience
+  of heart failure and 42 without. The dataset includes ECG, dual-site PPG, accelerometer-based
+  SCG, digital stethoscope audio, binaural in-ear cardiac audio, continuous blood
+  pressure, and respiratory effort. Most participants in the non-clinical cohort completed
+  two 30-minute sessions on different days, while heart failure cohort participants
+  completed one session. During each session, participants performed at least three
+  types of activities intended to alter their cardiovascular function. Auricle enables
+  researchers to evaluate new wearable cardiovascular monitoring methods using a standardized
+  benchmark with significant intra- and inter-subject variability. Starter code for
+  exploring and processing this dataset is available on GitHub [@auricleviz, @pulsekit].'
+Documentation: https://doi.org/10.13026/pmet-th75
+Contact: https://physionet.org/about/#contact_us
+ManagedBy: '[PhysioNet](https://physionet.org/)'
+UpdateFrequency: Not updated
+Tags:
+- aws-pds
+- life sciences
+- health
+- medicine
+License: Open Data Commons Attribution License v1.0
+Resources:
+- Description: https://doi.org/10.13026/pmet-th75
+  ARN: arn:aws:s3:::physionet-open/auricle/
+  Region: us-east-1
+  Type: S3 Bucket
+ADXCategories:
+- Healthcare & Life Sciences Data
